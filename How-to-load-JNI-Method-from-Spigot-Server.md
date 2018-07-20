@@ -1,6 +1,7 @@
 Complete Java-based source code, such as the Minecraft Plugin, does not use native functions (Those designed in languages such as C and C ++, which are often referred to as JNI techniques) and most can be run inefficiently. However, this is necessary if you need low-level access, operating system data, and fast throughput.<br>
 
-As usual, Most call the native method after loading the library using `System.load(libname)` or `System.loadLibrary(libname)`. However, if you do not have this initial step, you can cause Link Error.<br><br>
+As usual, it will call the native method after loading the library using `System.load(libname)` or 
+`System.loadLibrary(libname)`. However, If you do not have this initial step, It causes UnspecifiedLinkError.<br><br>
 Server platforms based on CraftBukkit such as Spigot don't fully reload the resources of the plugin, Among them are JVM resources related to Java Native Interface (JNI). Therefore, plug-ins based on the server platform must have a separate framework to manage the JNI libraries. So, if these platforms are not designed, your server may not be running securely when using the JNI Method.
 
 If you want to load a method using JNI, you can safely call it using the `@SafetyExecutable` annotation.<br><br>
