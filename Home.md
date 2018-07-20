@@ -1,1 +1,1 @@
-Welcome to the Ruskit wiki!
+Welcome to the API documentation. This wiki is a document that you can refer to when creating your plugin using the Ruskit plugin API.
