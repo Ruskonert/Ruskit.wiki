@@ -1,6 +1,8 @@
 As usual, Most call the native method after loading the library using `System.load(libname)` or `System.loadLibrary(libname)`. However, if you do not have this initial step, you can cause Link Error.
+
 If you want to load a method using JNI, you can safely call it using the `@SafetyExecutable` annotation.<br><br>
-The example below describes an example source code that safely calls native methods through the `"MyJniLibrary"` library file:
+So you don't have to call the function like System.load () every time unless you don't this.
+The example below describes an example source code that safely calls native methods through the `"MyJniLibrary"` library file,
 
 ```java
 package io.github.ruskonert;
