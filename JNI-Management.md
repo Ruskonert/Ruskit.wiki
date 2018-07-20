@@ -1,1 +1,0 @@
-The side menu contains content related to JNI.
