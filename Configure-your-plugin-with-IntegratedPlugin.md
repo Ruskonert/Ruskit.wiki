@@ -19,4 +19,4 @@ public class MyJNIClass extends JavaPlugin
 }
 
 ```
-This method allows you to override the basic methods such as `onEnable()` and `onDisable()`. The `IntegratedPlugin` contains the tools you primarily d# esign. Examples include outputting plugin messages, designing persistent tasks, and command line help for users.
+This method allows you to override the basic methods such as `onEnable()` and `onDisable()`. The `IntegratedPlugin` contains the tools you primarily design. Examples include outputting plugin messages, designing persistent tasks, and command line help for users.
