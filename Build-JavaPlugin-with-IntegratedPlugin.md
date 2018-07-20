@@ -1,0 +1,1 @@
+When you first create a plugin for the first time, You will inherit the `JavaPlugin` class.
