@@ -5,7 +5,7 @@ package io.github.ruskonert;
 
 import org.bukkit.plugin.java.JavaPlugin;
 
-public class MyJNIClass extends JavaPlugin
+public class MyPlugin extends JavaPlugin
 {
     @Override
     public void onEnable() {
